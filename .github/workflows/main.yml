@@ -4,12 +4,12 @@ on: push
 
 jobs:
 
-build:
+      build:
 
-runs-on: Ubuntu-latest
+            runs-on: Ubuntu-latest
 
-steps:
+      steps:
 
-      - name: Print Message
+            - name: Print Message
 
         run: echo "CI pipeline running"
